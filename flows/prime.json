@@ -1,0 +1,68 @@
+{
+  "app": "prime",
+
+  "url": "https://amazon.com/code",
+
+  "steps": [
+
+    {
+      "action": "enter_text",
+      "locator": {
+        "type": "id",
+        "value": ["ap_email", "ap_email_login"]
+      },
+      "value": "{email}"
+    },
+
+    {
+      "action": "click",
+      "locator": {
+        "type": "xpath",
+        "value": "//input[@aria-labelledby='continue-announce']"
+      }
+    },
+
+    {
+      "action": "enter_text",
+      "locator": {
+        "type": "id",
+        "value": "ap_password"
+      },
+      "value": "{password}"
+    },
+
+    {
+      "action": "click",
+      "locator": {
+        "type": "id",
+        "value": "signInSubmit"
+      }
+    },
+
+    {
+      "action": "enter_text",
+      "locator": {
+        "type": "id",
+        "value": "cbl-registration-field"
+      },
+      "value": "{otp}"
+    },
+
+    {
+      "action": "click",
+      "locator": {
+        "type": "id",
+        "value": "cbl-continue-button"
+      }
+    },
+
+    {
+      "action": "click",
+      "locator": {
+        "type": "id",
+        "value": "cbl-info-connect-button"
+      }
+    }
+
+  ]
+}

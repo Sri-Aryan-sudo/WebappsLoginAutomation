@@ -1,0 +1,45 @@
+{
+    "app": "peacock",
+    "url": "https://peacocktv.com/tv",
+  "steps": [
+    {
+      "action": "enter_text",
+      "locator": {
+        "type": "id",
+        "value": "activationCode"
+      },
+      "value": "{otp}"
+    },
+    {
+      "action": "click",
+      "locator": {
+        "type": "css",
+        "value": "button[data-testid='device-activation-one-time-password']"
+      }
+    },
+    
+    {
+      "action": "enter_text",
+      "locator": {
+        "type": "id",
+        "value": "userIdentifier"
+      },
+      "value": "${username}"
+    },
+    {
+      "action": "enter_text",
+      "locator": {
+        "type": "id",
+        "value": "password"
+      },
+      "value": "${password}"
+    },
+    {
+      "action": "click",
+      "locator": {
+        "type": "css",
+        "value": "[data-testid='sign-in-form__submit']"
+      }
+    }
+  ]
+}

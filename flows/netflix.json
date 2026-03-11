@@ -1,0 +1,42 @@
+{
+    "app":"netflix",
+    "url":"https://netflix.com/tv2",
+    "steps":[
+        {
+  "action": "enter_text",
+  "locator": {
+    "type": "css",
+    "value": "input[data-uia^='pin-number']"
+  },
+  "value": "{otp}"
+},{
+      "action": "click",
+      "locator": {
+        "type": "css",
+        "value": "button[data-uia='witcher-code-submit']"
+      }
+    },{
+      "action": "enter_text",
+      "locator": {
+        "type": "css",
+        "value": "input[data-uia='field-userLoginId']"
+      },
+      "value": "{email}"
+    },
+    {
+      "action": "enter_text",
+      "locator": {
+        "type": "css",
+        "value": "input[data-uia='field-password']"
+      },
+      "value": "{password}"
+    },
+    {
+      "action": "click",
+      "locator": {
+        "type": "css",
+        "value": "button[data-uia='sign-in-button']"
+      }
+    }
+    ]
+}

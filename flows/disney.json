@@ -1,0 +1,36 @@
+{
+  "app": "disney",
+  "url": "https://www.disneyplus.com/begin",
+  "steps": [
+    {
+  "action": "enter_text",
+  "locator": {
+    "type": "xpath",
+    "value": "//input[@name='otp']"
+  },
+  "value": "{otp}"
+},
+    {
+      "action": "click",
+      "locator": { "type": "xpath", "value": "//button[@data-testid='continue-btn']" }
+    },
+    {
+      "action": "enter_text",
+      "locator": { "type": "id", "value": "email" },
+      "value": "{email}"
+    },
+    {
+      "action": "click",
+      "locator": { "type": "xpath", "value": "//button[@data-testid='continue-btn']" }
+    },
+    {
+      "action": "enter_text",
+      "locator": { "type": "id", "value": "password" },
+      "value": "{password}"
+    },
+    {
+      "action": "click",
+      "locator": { "type": "xpath", "value": "//button[normalize-space()='Log In']" }
+    }
+  ]
+}
